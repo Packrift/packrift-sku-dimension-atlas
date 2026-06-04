@@ -1,0 +1,24 @@
+{
+  "types": {
+    "resourceTypeGeneral": "Dataset"
+  },
+  "titles": [
+    {
+      "title": "Packrift SKU Dimension Atlas"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Packrift"
+    }
+  ],
+  "publisher": "Packrift",
+  "publicationYear": "2026",
+  "url": "https://packrift-sku-dimension-atlas.vercel.app",
+  "descriptions": [
+    {
+      "description": "Public Packrift catalog-approved SKU dimension, weight, price-band, and product-type reference atlas.",
+      "descriptionType": "Abstract"
+    }
+  ]
+}

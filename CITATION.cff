@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Packrift SKU Dimension Atlas
+message: Cite this public Packrift reference atlas by title and URL.
+type: dataset
+authors:
+  - name: Packrift
+url: https://packrift-sku-dimension-atlas.vercel.app
+date-released: 2026-06-01
+license: CC-BY-4.0

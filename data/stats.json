@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-06-01T08:13:06Z",
+  "site": "https://packrift-sku-dimension-atlas.vercel.app",
+  "source": "Packrift public catalog product graph snapshot",
+  "public_rows": 2510,
+  "families": 9,
+  "product_types": 15,
+  "price_bands": 4,
+  "weight_bands": 4,
+  "longest_side_bands": 5,
+  "inventory_bands": 3,
+  "selection_rule": "catalog-approved, in-stock rows with title, SKU, handle, public price, inventory, shipping weight, and complete dimensions",
+  "excluded_fields": [
+    "customer/order/cart data",
+    "supplier cost",
+    "margin",
+    "raw AI status codes",
+    "local source file paths"
+  ]
+}

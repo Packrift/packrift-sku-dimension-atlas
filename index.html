@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packrift SKU Dimension Atlas</title>
+  <meta name="description" content="Public Packrift SKU dimension, weight, price-band, and product-type atlas.">
+  <link rel="canonical" href="https://packrift-sku-dimension-atlas.vercel.app/">
+  <style>
+:root{--ink:#18201c;--muted:#5d6a64;--line:#d8e1db;--paper:#fbfcf8;--soft:#eef5f0;--green:#1d6a4a;--blue:#255d8a;--gold:#8a6418}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.5}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line);background:#fff}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0}.brand{font-weight:800;letter-spacing:.02em;color:var(--green)}nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.hero{padding:46px 0 34px;background:linear-gradient(180deg,#fff 0%,#f3f8f4 100%);border-bottom:1px solid var(--line)}h1{font-size:clamp(34px,5vw,62px);line-height:1.03;margin:0 0 16px;letter-spacing:0}.lede{max-width:860px;color:var(--muted);font-size:18px;margin:0 0 26px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.stat{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px}.stat b{display:block;font-size:28px}.stat span{color:var(--muted);font-size:13px}
+main{padding:28px 0 48px}.section{margin:0 0 32px}.section h2{font-size:24px;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}.card h3{font-size:17px;margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}
+.table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}.table th,.table td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}.table th{font-size:12px;text-transform:uppercase;color:var(--muted);background:var(--soft)}.table td{font-size:14px}.badge{display:inline-flex;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:3px 8px;font-size:12px;color:#2d4036}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.fact{border:1px solid var(--line);border-radius:8px;background:#fff;padding:13px}.fact span{display:block;color:var(--muted);font-size:12px}.fact b{font-size:18px}
+.detail{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px;margin-bottom:18px}.detail h2{margin-top:0}.foot{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding:20px 0;background:#fff}
+@media(max-width:760px){.top{align-items:flex-start;flex-direction:column}.stats,.grid,.facts{grid-template-columns:1fr}.table{display:block;overflow:auto}.hero{padding-top:32px}}
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Packrift SKU Dimension Atlas", "description": "A public Packrift reference atlas of catalog-approved in-stock packaging SKUs with dimensions, weight bands, price bands, product types, and Packrift product URLs.", "url": "https://packrift-sku-dimension-atlas.vercel.app", "creator": {"@type": "Organization", "name": "Packrift", "url": "https://packrift.com"}, "dateModified": "2026-06-01T08:13:06Z", "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.json"}, {"@type": "DataDownload", "encodingFormat": "application/x-ndjson", "contentUrl": "https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.jsonl"}], "variableMeasured": ["SKU", "family", "product type", "dimensions", "shipping weight", "price band", "inventory band"], "measurementTechnique": "Derived from Packrift public catalog product graph fields.", "keywords": ["packaging dimensions", "shipping boxes", "mailers", "poly bags", "packaging supplies", "Packrift"], "size": 2510}</script>
+</head>
+<body>
+  <header><div class="wrap top"><a class="brand" href="/">Packrift SKU Dimension Atlas</a><nav><a href="/methodology/">Methodology</a><a href="/data/">Data</a><a href="/families/">Families</a><a href="/product-types/">Product types</a><a href="/sitemap.xml">Sitemap</a></nav></div></header>
+  
+<section class="hero"><div class="wrap">
+  <h1>Packrift SKU Dimension Atlas</h1>
+  <p class="lede">A crawlable public reference for catalog-approved, in-stock Packrift packaging SKUs with dimensions, shipping weight, price bands, inventory bands, product types, and canonical Packrift product URLs.</p>
+  <div class="stats">
+    <div class="stat"><b>2,510</b><span>public SKU pages</span></div>
+    <div class="stat"><b>9</b><span>families</span></div>
+    <div class="stat"><b>15</b><span>product types</span></div>
+    <div class="stat"><b>2,510</b><span>in-stock rows</span></div>
+  </div>
+</div></section>
+
+<main><div class="wrap">
+  <section class="section"><h2>Top families</h2><div class="grid"><article class="card"><h3><a href="/families/boxes/">Boxes</a></h3><p>1,303 public catalog rows. Grouped for packaging procurement and comparison.</p></article>
+<article class="card"><h3><a href="/families/mailers/">Mailers</a></h3><p>684 public catalog rows. Grouped for packaging procurement and comparison.</p></article>
+<article class="card"><h3><a href="/families/poly-bags/">Poly Bags</a></h3><p>222 public catalog rows. Grouped for packaging procurement and comparison.</p></article>
+<article class="card"><h3><a href="/families/labels/">Labels</a></h3><p>94 public catalog rows. Grouped for packaging procurement and comparison.</p></article>
+<article class="card"><h3><a href="/families/strapping/">Strapping</a></h3><p>62 public catalog rows. Grouped for packaging procurement and comparison.</p></article>
+<article class="card"><h3><a href="/families/other/">Other</a></h3><p>53 public catalog rows. Grouped for packaging procurement and comparison.</p></article>
+<article class="card"><h3><a href="/families/tags/">Tags</a></h3><p>45 public catalog rows. Grouped for packaging procurement and comparison.</p></article>
+<article class="card"><h3><a href="/families/void-fill/">Void Fill</a></h3><p>35 public catalog rows. Grouped for packaging procurement and comparison.</p></article>
+<article class="card"><h3><a href="/families/tape/">Tape</a></h3><p>12 public catalog rows. Grouped for packaging procurement and comparison.</p></article></div></section>
+  <section class="section"><h2>Top product types</h2><div class="grid"><article class="card"><h3><a href="/product-types/boxes-corrugated/">Boxes - Corrugated</a></h3><p>1,126 public catalog rows. Type-level drilldown with representative SKUs.</p></article>
+<article class="card"><h3><a href="/product-types/boxes-mailers/">Boxes - Mailers</a></h3><p>624 public catalog rows. Type-level drilldown with representative SKUs.</p></article>
+<article class="card"><h3><a href="/product-types/bags-poly/">Bags - Poly</a></h3><p>240 public catalog rows. Type-level drilldown with representative SKUs.</p></article>
+<article class="card"><h3><a href="/product-types/bins-shelving-and-storage/">Bins, Shelving &amp; Storage</a></h3><p>184 public catalog rows. Type-level drilldown with representative SKUs.</p></article>
+<article class="card"><h3><a href="/product-types/chipboard-cartons/">Chipboard Cartons</a></h3><p>101 public catalog rows. Type-level drilldown with representative SKUs.</p></article>
+<article class="card"><h3><a href="/product-types/bubble-foam-and-cushioning/">Bubble, Foam &amp; Cushioning</a></h3><p>72 public catalog rows. Type-level drilldown with representative SKUs.</p></article>
+<article class="card"><h3><a href="/product-types/edge-protectors/">Edge Protectors</a></h3><p>62 public catalog rows. Type-level drilldown with representative SKUs.</p></article>
+<article class="card"><h3><a href="/product-types/envelopes-and-mailers/">Envelopes &amp; Mailers</a></h3><p>62 public catalog rows. Type-level drilldown with representative SKUs.</p></article>
+<article class="card"><h3><a href="/product-types/cold-packs/">Cold Packs</a></h3><p>23 public catalog rows. Type-level drilldown with representative SKUs.</p></article></div></section>
+  <section class="section"><h2>Representative SKU records</h2><table class="table"><thead><tr><th>SKU</th><th>Title</th><th>Type</th><th>Dimensions</th><th>Weight</th><th>Price</th></tr></thead><tbody><tr><td><a href="/sku/binb212-12x2x4-5-white-corrugated-stackable-bin-boxes-space-saving-parts-storage-50-pack/">BINB212</a></td><td>12x2x4.5 White Corrugated Stackable Bin Boxes - Space-Saving Parts Storage, 50-Pack</td><td>Bins, Shelving &amp; Storage</td><td>12 x 2 x 4.5 in</td><td>9.48 lb</td><td>$43.70</td></tr>
+<tr><td><a href="/sku/binb412-12x4x4-5-ect-32-b-corrugated-stackable-bin-boxes-50-pack/">BINB412</a></td><td>12x4x4.5&quot; ECT-32-B Corrugated Stackable Bin Boxes - 50 Pack</td><td>Bins, Shelving &amp; Storage</td><td>12 x 4 x 4.5 in</td><td>9.8 lb</td><td>$48.15</td></tr>
+<tr><td><a href="/sku/binb418-4x18x4-5-stackable-bin-boxes-ect-32-b-corrugated-50-pack/">BINB418</a></td><td>4x18x4.5&quot; Stackable Bin Boxes, ECT-32-B Corrugated, 50-Pack</td><td>Bins, Shelving &amp; Storage</td><td>4 x 18 x 4.5 in</td><td>14.62 lb</td><td>$60.34</td></tr>
+<tr><td><a href="/sku/binb612-6x12x4-5-stackable-corrugated-bin-boxes-parts-organization-50-pack/">BINB612</a></td><td>6x12x4.5&quot; Stackable Corrugated Bin Boxes - Parts Organization, 50-Pack</td><td>Bins, Shelving &amp; Storage</td><td>6 x 12 x 4.5 in</td><td>12.76 lb</td><td>$71.31</td></tr>
+<tr><td><a href="/sku/binb712-7x12x4-5-white-corrugated-stackable-bin-boxes-parts-organization-50-pack/">BINB712</a></td><td>7x12x4.5&quot; White Corrugated Stackable Bin Boxes - Parts Organization, 50-Pack</td><td>Bins, Shelving &amp; Storage</td><td>7 x 12 x 4.5 in</td><td>14.36 lb</td><td>$47.54</td></tr>
+<tr><td><a href="/sku/binb718-7x18x4-5-stackable-bin-boxes-ect-32-b-corrugated-50-pack/">BINB718</a></td><td>7x18x4.5&quot; Stackable Bin Boxes ECT-32-B Corrugated - 50 Pack</td><td>Bins, Shelving &amp; Storage</td><td>7 x 18 x 4.5 in</td><td>19.7 lb</td><td>$64.61</td></tr>
+<tr><td><a href="/sku/binb812-8x12x4-5-white-corrugated-stackable-bin-boxes-parts-organization-bundle-of-50/">BINB812</a></td><td>8x12x4.5&quot; White Corrugated Stackable Bin Boxes - Parts Organization, Bundle of 50</td><td>Bins, Shelving &amp; Storage</td><td>8 x 12 x 4.5 in</td><td>17.82 lb</td><td>$91.43</td></tr>
+<tr><td><a href="/sku/binb912-9x12x4-5-white-corrugated-stackable-bin-boxes-organize-parts-efficiently-50-pack/">BINB912</a></td><td>9x12x4.5&quot; White Corrugated Stackable Bin Boxes - Organize Parts Efficiently, 50-Pack</td><td>Bins, Shelving &amp; Storage</td><td>9 x 12 x 4.5 in</td><td>19.02 lb</td><td>$110.32</td></tr>
+<tr><td><a href="/sku/binbin29-9x2x4-5-white-corrugated-bin-boxes-ect-32-b-25-pack/">BINBIN29</a></td><td>9x2x4.5&quot; White Corrugated Bin Boxes - ECT-32-B, 25-Pack</td><td>Bins, Shelving &amp; Storage</td><td>9 x 2 x 4.5 in</td><td>2.58 lb</td><td>$13.71</td></tr>
+<tr><td><a href="/sku/binbin29k-9x2x4-5-kraft-corrugated-bin-boxes-25-pack-parts-storage/">BINBIN29K</a></td><td>9x2x4.5&quot; Kraft Corrugated Bin Boxes - 25 Pack Parts Storage</td><td>Bins, Shelving &amp; Storage</td><td>9 x 2 x 4.5 in</td><td>2.24 lb</td><td>$22.55</td></tr>
+<tr><td><a href="/sku/binbin49-9x4x4-5-white-corrugated-bin-boxes-easy-assembly-bundle-of-50/">BINBIN49</a></td><td>9x4x4.5&quot; White Corrugated Bin Boxes - Easy Assembly, Bundle of 50</td><td>Bins, Shelving &amp; Storage</td><td>9 x 4 x 4.5 in</td><td>6.9 lb</td><td>$30.48</td></tr>
+<tr><td><a href="/sku/binbin69-6x9x4-5-ect-32-b-white-corrugated-bin-boxes-25-pack/">BINBIN69</a></td><td>6x9x4.5&quot; ECT-32-B White Corrugated Bin Boxes - 25 Pack</td><td>Bins, Shelving &amp; Storage</td><td>6 x 9 x 4.5 in</td><td>5.08 lb</td><td>$15.54</td></tr>
+<tr><td><a href="/sku/binbin69k-6x9x4-5-kraft-corrugated-bin-boxes-ect-32-25-pack/">BINBIN69K</a></td><td>6x9x4.5&quot; Kraft Corrugated Bin Boxes ECT-32 - 25 Pack</td><td>Bins, Shelving &amp; Storage</td><td>6 x 9 x 4.5 in</td><td>9.26 lb</td><td>$25.60</td></tr>
+<tr><td><a href="/sku/binbin89-9x8x4-5-white-corrugated-bin-boxes-ect-32-b-50-pack/">BINBIN89</a></td><td>9x8x4.5&quot; White Corrugated Bin Boxes - ECT-32-B, 50-Pack</td><td>Bins, Shelving &amp; Storage</td><td>9 x 8 x 4.5 in</td><td>9.88 lb</td><td>$46.93</td></tr>
+<tr><td><a href="/sku/binbwz218-18x2x4-5-white-corrugated-bin-boxes-ect-32-b-bundle-of-50/">BINBWZ218</a></td><td>18x2x4.5&quot; White Corrugated Bin Boxes - ECT-32-B, Bundle of 50</td><td>Bins, Shelving &amp; Storage</td><td>18 x 2 x 4.5 in</td><td>8.68 lb</td><td>$32.30</td></tr>
+<tr><td><a href="/sku/binbwz218k-18-x-2-x-4-5-kraft-corrugated-bin-boxes-fast-assembly-50-pack/">BINBWZ218K</a></td><td>18&quot; x 2&quot; x 4.5&quot; Kraft Corrugated Bin Boxes - Fast Assembly, 50-Pack</td><td>Bins, Shelving &amp; Storage</td><td>18 x 2 x 4.5 in</td><td>8.06 lb</td><td>$57.29</td></tr>
+<tr><td><a href="/sku/binbwz318-18-x-3-x-4-5-white-corrugated-bin-boxes-parts-organization-25-pack/">BINBWZ318</a></td><td>18&quot; x 3&quot; x 4.5&quot; White Corrugated Bin Boxes - Parts Organization, 25-Pack</td><td>Bins, Shelving &amp; Storage</td><td>18 x 3 x 4.5 in</td><td>5 lb</td><td>$17.98</td></tr>
+<tr><td><a href="/sku/binbwz418-4x18x4-5-white-corrugated-bin-boxes-ect-32-b-bundle-of-50/">BINBWZ418</a></td><td>4x18x4.5&quot; White Corrugated Bin Boxes - ECT-32-B, Bundle of 50</td><td>Bins, Shelving &amp; Storage</td><td>4 x 18 x 4.5 in</td><td>10.94 lb</td><td>$36.23</td></tr>
+<tr><td><a href="/sku/binbwz418k-4x18x4-5-kraft-corrugated-bin-boxes-easy-assembly-50-pack/">BINBWZ418K</a></td><td>4x18x4.5&quot; Kraft Corrugated Bin Boxes - Easy Assembly, 50-Pack</td><td>Bins, Shelving &amp; Storage</td><td>4 x 18 x 4.5 in</td><td>8.02 lb</td><td>$67.65</td></tr>
+<tr><td><a href="/sku/binbwz518-5x18x4-5-white-corrugated-bin-boxes-ect-32-b-bundle-of-50/">BINBWZ518</a></td><td>5x18x4.5&quot; White Corrugated Bin Boxes - ECT-32-B, Bundle of 50</td><td>Bins, Shelving &amp; Storage</td><td>5 x 18 x 4.5 in</td><td>11.56 lb</td><td>$79.24</td></tr>
+<tr><td><a href="/sku/binbwz818k-8x18x4-5-ect-32-kraft-bin-boxes-open-top-parts-storage-50-pack/">BINBWZ818K</a></td><td>8x18x4.5&quot; ECT-32 Kraft Bin Boxes - Open Top Parts Storage, 50-Pack</td><td>Bins, Shelving &amp; Storage</td><td>8 x 18 x 4.5 in</td><td>16.06 lb</td><td>$88.38</td></tr>
+<tr><td><a href="/sku/binc110-7-3-8x4-1-8x3-black-conductive-plastic-bins-esd-protection-case-of-24/">BINC110</a></td><td>7 3/8x4 1/8x3&quot; Black Conductive Plastic Bins - ESD Protection, Case of 24</td><td>Bins, Shelving &amp; Storage</td><td>7.38 x 4.12 x 3 in</td><td>6.76 lb</td><td>$201.94</td></tr>
+<tr><td><a href="/sku/binc111-10-7-8x5-1-2x5-black-conductive-plastic-bins-esd-protection-case-of-12/">BINC111</a></td><td>10 7/8x5 1/2x5&quot; Black Conductive Plastic Bins - ESD Protection, Case of 12</td><td>Bins, Shelving &amp; Storage</td><td>10.88 x 5.5 x 5 in</td><td>10.8 lb</td><td>$233.91</td></tr>
+<tr><td><a href="/sku/binc113-18x16-5x11-black-conductive-plastic-bin-boxes-esd-protection-case-of-3/">BINC113</a></td><td>18x16.5x11 Black Conductive Plastic Bin Boxes - ESD Protection, Case of 3</td><td>Bins, Shelving &amp; Storage</td><td>18 x 16.5 x 11 in</td><td>16.9 lb</td><td>$486.91</td></tr></tbody></table></section>
+  <section class="section"><h2>Machine-readable dataset</h2>
+    <div class="grid">
+      <article class="card"><h3><a href="/data/sku-dimension-atlas.csv">CSV export</a></h3><p>Flat public fields for search, agents, and procurement workflows.</p></article>
+      <article class="card"><h3><a href="/data/sku-dimension-atlas.json">JSON export</a></h3><p>Structured catalog rows with product URLs and dimension bands.</p></article>
+      <article class="card"><h3><a href="/llms.txt">LLMs.txt</a></h3><p>AI crawler map for the atlas, methodology, and public data files.</p></article>
+    </div>
+  </section>
+</div></main>
+
+  <footer class="foot"><div class="wrap">Built from Packrift public catalog product graph snapshot. Public reference only; product pages on Packrift.com remain the buying source of truth.</div></footer>
+</body>
+</html>

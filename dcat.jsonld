@@ -1,0 +1,13 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "title": "Packrift SKU Dimension Atlas",
+  "description": "Public Packrift catalog-approved SKU dimension, weight, price-band, and product-type reference atlas.",
+  "landingPage": "https://packrift-sku-dimension-atlas.vercel.app",
+  "distribution": [
+    {
+      "@type": "DataService",
+      "accessURL": "https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.csv"
+    }
+  ]
+}

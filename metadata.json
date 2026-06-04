@@ -1,0 +1,20 @@
+{
+  "name": "Packrift SKU Dimension Atlas",
+  "description": "Public Packrift catalog-approved SKU dimension, weight, price-band, and product-type reference atlas.",
+  "url": "https://packrift-sku-dimension-atlas.vercel.app",
+  "generated_at": "2026-06-01T08:13:06Z",
+  "source": "Packrift public catalog product graph snapshot",
+  "publisher": {
+    "name": "Packrift",
+    "url": "https://packrift.com"
+  },
+  "license": "CC-BY-4.0",
+  "rows": 2510,
+  "sitemap": "https://packrift-sku-dimension-atlas.vercel.app/sitemap.xml",
+  "robots": "https://packrift-sku-dimension-atlas.vercel.app/robots.txt",
+  "downloads": {
+    "csv": "https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.csv",
+    "json": "https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.json",
+    "jsonl": "https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.jsonl"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Packrift SKU Dimension Atlas",
+  "name_for_model": "packrift_sku_dimension_atlas",
+  "description_for_human": "Public Packrift catalog-approved SKU dimension, weight, price-band, and product-type reference atlas.",
+  "description_for_model": "Public Packrift catalog-approved SKU dimension, weight, price-band, and product-type reference atlas.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-sku-dimension-atlas.vercel.app/openapi.json"
+  }
+}

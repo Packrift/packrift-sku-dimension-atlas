@@ -1,0 +1,11 @@
+# Packrift SKU Dimension Atlas
+
+> Public Packrift SKU dimension, shipping weight, price-band, and product-type atlas.
+
+- Root: https://packrift-sku-dimension-atlas.vercel.app/
+- Methodology: https://packrift-sku-dimension-atlas.vercel.app/methodology/
+- CSV: https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.csv
+- JSON: https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.json
+- JSONL: https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.jsonl
+- Sitemap: https://packrift-sku-dimension-atlas.vercel.app/sitemap.xml
+- Agent manifest: https://packrift-sku-dimension-atlas.vercel.app/agent-manifest.json

@@ -1,0 +1,178 @@
+{
+  "validated_at": "2026-06-04T04:25:55Z",
+  "status": "pass",
+  "package_root": ".",
+  "source_site": "https://packrift-sku-dimension-atlas.vercel.app/",
+  "checks": {
+    "file_count_excluding_validation_receipt": 2586,
+    "final_file_count_including_validation_receipt": 2587,
+    "html_file_count": 2559,
+    "sku_html_pages": 2510,
+    "json_files_parsed": 13,
+    "jsonl_files_parsed": 1,
+    "jsonl_rows": {
+      "data/sku-dimension-atlas.jsonl": 2510
+    },
+    "csv_files_parsed": 2,
+    "csv_rows": {
+      "data/field-dictionary.csv": 19,
+      "data/sku-dimension-atlas.csv": 2511
+    },
+    "sitemap_url_count": 2578,
+    "sitemap_missing_local_files": [],
+    "excluded_artifact_hits": [],
+    "private_marker_hits": [],
+    "live_readbacks": {
+      "/": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/",
+        "status": 200,
+        "bytes_sampled": 16835,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/robots.txt": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/robots.txt",
+        "status": 200,
+        "bytes_sampled": 92,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/sitemap.xml": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/sitemap.xml",
+        "status": 200,
+        "bytes_sampled": 456331,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/llms.txt": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/llms.txt",
+        "status": 200,
+        "bytes_sampled": 667,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/data/stats.json": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/data/stats.json",
+        "status": 200,
+        "bytes_sampled": 621,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/data/sku-dimension-atlas.csv": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.csv",
+        "status": 200,
+        "bytes_sampled": 500000,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/data/sku-dimension-atlas.jsonl": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.jsonl",
+        "status": 200,
+        "bytes_sampled": 500000,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/data/sku-dimension-atlas.json": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/data/sku-dimension-atlas.json",
+        "status": 200,
+        "bytes_sampled": 500000,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/data/field-dictionary.csv": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/data/field-dictionary.csv",
+        "status": 200,
+        "bytes_sampled": 815,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/openapi.json": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/openapi.json",
+        "status": 200,
+        "bytes_sampled": 773,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/.well-known/openapi.json": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/.well-known/openapi.json",
+        "status": 200,
+        "bytes_sampled": 773,
+        "x_robots_tag": null,
+        "ok": true
+      },
+      "/agent-manifest.json": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/agent-manifest.json",
+        "status": 200,
+        "bytes_sampled": 4550,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/.well-known/agent-manifest.json": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/.well-known/agent-manifest.json",
+        "status": 200,
+        "bytes_sampled": 4550,
+        "x_robots_tag": null,
+        "ok": true
+      },
+      "/.well-known/ai-plugin.json": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/.well-known/ai-plugin.json",
+        "status": 200,
+        "bytes_sampled": 546,
+        "x_robots_tag": null,
+        "ok": true
+      },
+      "/datapackage.json": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/datapackage.json",
+        "status": 200,
+        "bytes_sampled": 437,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/dcat.jsonld": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/dcat.jsonld",
+        "status": 200,
+        "bytes_sampled": 474,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/datacite.json": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/datacite.json",
+        "status": 200,
+        "bytes_sampled": 508,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/CITATION.cff": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/CITATION.cff",
+        "status": 200,
+        "bytes_sampled": 264,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/sample-sku": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/sku/binb212-12x2x4-5-white-corrugated-stackable-bin-boxes-space-saving-parts-storage-50-pack/",
+        "status": 200,
+        "bytes_sampled": 6331,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/public-key": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/7d4ea0e32d6f4924b35d7b8c4e3a95f1.txt",
+        "status": 200,
+        "bytes_sampled": 33,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      },
+      "/indexnow-key": {
+        "url": "https://packrift-sku-dimension-atlas.vercel.app/indexnow-key.txt",
+        "status": 200,
+        "bytes_sampled": 33,
+        "x_robots_tag": "index, follow",
+        "ok": true
+      }
+    },
+    "live_stats_match_local": true,
+    "live_sitemap_matches_local": true
+  },
+  "errors": []
+}

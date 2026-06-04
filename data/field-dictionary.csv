@@ -1,0 +1,19 @@
+field,description
+sku,Packrift SKU.
+title,Public Packrift catalog title.
+family,Public packaging family.
+product_type,Public product type.
+product_url,Canonical Packrift product URL.
+price,Public catalog price snapshot.
+price_band,Rounded price range used for browsing.
+inventory_band,Inventory range, not exact private replenishment logic.
+shipping_weight_lb,Shipping weight in pounds.
+weight_band,Rounded shipping weight range.
+length_in,Package/product length in inches.
+width_in,Package/product width in inches.
+height_in,Package/product height in inches.
+cubic_in,Length times width times height.
+dimensional_weight_lb,Cubic inches divided by 139 for reference only.
+longest_side_band,Bucket for the longest measured side.
+availability,Public availability label.
+catalog_status,Public catalog readiness label.

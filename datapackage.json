@@ -1,0 +1,18 @@
+{
+  "profile": "data-package",
+  "name": "packrift-sku-dimension-atlas",
+  "title": "Packrift SKU Dimension Atlas",
+  "description": "Public Packrift catalog-approved SKU dimension, weight, price-band, and product-type reference atlas.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "sku-dimension-atlas",
+      "path": "data/sku-dimension-atlas.csv",
+      "format": "csv"
+    }
+  ]
+}
